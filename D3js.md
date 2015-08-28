@@ -26,7 +26,7 @@ If you prefer to keep it minimal, different options.
 
 On any platform, if you have nodejs already installed, run `npm install http-server -g` and navigate to the demo folder and, on the command line, run `http-server`. Then open your browser and go to `http://localhost:8080`.
 
-On OSX, if you don't have nodejs installed or are reluctant to install anything globally, run `python -m SimpleHTTPServer`. Then open your browser and go to `http://localhost:8080`.
+On OSX, if you don't have nodejs installed or are reluctant to install anything globally, run `python -m SimpleHTTPServer`. Then open your browser and go to `http://localhost:8000`.
 
 On Unix environments, if you get tired of using the command line for each demo, create a file called server.command, make the file executable `chmod u+x server.command`, paste this content in it.
 
@@ -42,7 +42,7 @@ or
     open http://0.0.0.0:8080/
     http-server
 
-From now on, you can simply drag that file in any demo folder and double click on it. No need to open the command line anymore. (Remember to press the reload button on the browser window that automatically opened)
+From now on, you can simply drag that file in any demo folder and double click on it. No need to open the command line anymore.
 
 On Windows, download the [windows webserver](https://github.com/GerHobbelt/Developing-a-D3.js-Edge/tree/master/webserver) provided with the sample code of developing a d3js edge. As per the instructions given "Start the application and drag index.html onto the window to have the server serve this collection."
 
