@@ -30,7 +30,7 @@
 * [Jim Vallandingham](http://vallandingham.me/vis/)
 * [Luis Carli](http://luiscarli.com/doc/projects)
 
-# Running Code over a server
+### Running Code over a server
 
 Most demos will use ajax to load data from a json file. This requires the code to be run over a server. If you have nodejs already installed, run `npm install http-server -g` and navigate to the demo directory and, on the command line, run `http-server`. Then open your browser and go to http://localhost:8080.
 
