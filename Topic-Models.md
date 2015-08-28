@@ -26,10 +26,28 @@ In natural language processing, Latent Dirichlet allocation (LDA) is a generativ
 
 Topic modeling is a form of text mining, a way of identifying patterns in a corpus. You take your corpus and run it through a tool which groups words across the corpus into 'topics' [journalofdigitalhumanities](http://journalofdigitalhumanities.org/2-1/topic-modeling-a-basic-introduction-by-megan-r-brett/)
 
+### Principal Component Analysis
+
+Principal component analysis (PCA) is a statistical procedure that uses an orthogonal transformation to convert a set of observations of possibly correlated variables into a set of values of linearly uncorrelated variables called principal components. [Wikipedia](https://en.wikipedia.org/wiki/Principal_component_analysis)
+
+
 ## Visualisations
 
 ### Word clouds
 
 [Topics word clouds](https://gist.github.com/emeeks/3361332) and associated [blog post](https://dhs.stanford.edu/algorithmic-literacy/using-word-clouds-for-topic-modeling-results/)
 
-[LDA-Based Topic Modelling in Javascript](http://chaoticity.com/lda-based-topic-modelling-in-javascript-an-update/)
+[LDA-Based Topic Modelling in Javascript, update](http://chaoticity.com/lda-based-topic-modelling-in-javascript-an-update/)
+
+### DNA Bar
+
+[LDA-Based Topic Modelling in Javascript](http://chaoticity.com/lda-based-topic-modelling-in-javascript/)
+
+### Topic correlations
+
+[jsLDA](http://mimno.infosci.cornell.edu/jsLDA/)
+
+### Force directed graph
+
+[Visualizing topic models](http://tedunderwood.com/2012/11/11/visualizing-topic-models/)
+
