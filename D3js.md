@@ -1,10 +1,12 @@
-## Demos
+## Learning d3js
+
+### Demos
 
 * [d3 gallery](http://christopheviau.com/d3list/gallery.html)
 * [d3js bl.ocks explorer](http://bl.ocksplorer.org/#/search/d3.select)
 * [d3js weekly newsletter](https://www.dashingd3js.com/data-visualization-and-d3-newsletter)
 
-## Code Examples that accompany d3js books on github
+### Code Examples that accompany d3js books on github
 
 * [Interactive Data Visualization for the Web](https://github.com/alignedleft/d3-book) by alignedleft 
 * [Visual Storytelling with D3](https://github.com/ritchieking/d3-book)
@@ -12,7 +14,7 @@
 * [Getting Started With D3](https://github.com/mikedewar/getting_started_with_d3)
 * [Developing a D3.js Edge](https://github.com/GerHobbelt/Developing-a-D3.js-Edge)
 
-## Learn from the best
+### Learn from the best
 
 (in no particular order)
 * [Mike Bostock](http://bl.ocks.org/mbostock)
