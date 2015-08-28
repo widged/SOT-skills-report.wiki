@@ -27,4 +27,4 @@ The skill tags have been extracted from [stackoverflow tag list](http://stackove
 
 To change the number of skills listed for a candidate, change the max value in `tags.integer(0, 30)};`
 
-The filter is set to d.level less than 3 because we presume there are only 3 possible level values `['none', 'interested in learning', 'theoretical', 'practical']`
+The filter is set to d.level less than 3 because we presume there are only 3 possible level values `['interested in learning', 'theoretical', 'practical']`
