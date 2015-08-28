@@ -10,6 +10,22 @@
 
 * Follow the instructions on the [d3js](http://d3js.org/) website. Make sure you add `<meta charset='utf-8'>` in your html document (as d3 uses unicode for math symbols)
 
+#### Running Code over a server
+
+Most demos will use ajax to load data from a json file. This requires the code to be run over a server. If you have nodejs already installed, run `npm install http-server -g` and navigate to the demo folder and, on the command line, run `http-server`. Then open your browser and go to http://localhost:8080.
+
+On OSX, if you don't have nodejs installed or are reluctant to install anything globally, run `python -m SimpleHTTPServer`. Then open your browser and go to http://localhost:8080.
+
+If you get tired of using the command line for each demo, create a file called server.command, make the file executable `chmod u+x server.command`, paste this content in it.
+
+    #!/bin/bash
+    cd "$(dirname "$0")"
+    open http://0.0.0.0:8080/
+    http-server
+
+From now on, you can simply drag that file in any demo folder and double click on it. No need to open the command line anymore.
+
+
 ### Code Examples that accompany d3js books on github
 
 * [Interactive Data Visualization for the Web](https://github.com/alignedleft/d3-book) by alignedleft 
@@ -30,17 +46,3 @@
 * [Jim Vallandingham](http://vallandingham.me/vis/)
 * [Luis Carli](http://luiscarli.com/doc/projects)
 
-### Running Code over a server
-
-Most demos will use ajax to load data from a json file. This requires the code to be run over a server. If you have nodejs already installed, run `npm install http-server -g` and navigate to the demo directory and, on the command line, run `http-server`. Then open your browser and go to http://localhost:8080.
-
-On OSX, if you don't have nodejs installed or are reluctant to install anything globally, run `python -m SimpleHTTPServer`. Then open your browser and go to http://localhost:8080.
-
-If you get tired of using the command line for each demo, create a file called server.command, make the file executable `chmod u+x server.command`, paste this content in it.
-
-    #!/bin/bash
-    cd "$(dirname "$0")"
-    open http://0.0.0.0:8080/
-    http-server
-
-From now on, you can simply drag that file in any demo folder and double click on it. No need to open the command line anymore.
