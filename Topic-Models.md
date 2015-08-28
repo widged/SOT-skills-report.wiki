@@ -59,3 +59,7 @@ Principal component analysis (PCA) is a statistical procedure that uses an ortho
 ### Tree of clusters
 
 [Visualising Structure in Topic Models](http://quantifyingmemory.blogspot.co.nz/2013/11/visualising-structure-in-topic-models.html)
+
+### Elastic lists
+
+[Elastic Lists for Faceted Search](http://thenoisychannel.com/2010/05/20/elastic-lists-for-faceted-search-now-open-source)
