@@ -1,7 +1,29 @@
 ### Choosing a chart
 
+[The Graphic Continuum](http://blog.visual.ly/graphic-continuum/). Poster taxonomy of different types of charts, and how they all relate to each other.
+
 [A Taxonomy of Data Visualization](http://visualizing.org/stories/taxonomy-data-visualization)
 
 [A Tour through the Visualization Zoo](https://queue.acm.org/detail.cfm?id=1805128) by Jeffrey Heer, Michael Bostock, and Vadim Ogievetsky
 
-[Chart chooser diagram](https://apandre.wordpress.com/dataviews/choiceofchart/)
+[Chart chooser diagram](https://apandre.wordpress.com/dataviews/choiceofchart/) (classical charts)
+
+[Data Visualization: Modern Approaches](http://www.smashingmagazine.com/2007/08/02/data-visualization-modern-approaches/)
+
+[Designing Effective Tables and Graphs](https://www.perceptualedge.com/images/Effective_Chart_Design.pdf) by Stephen Few, with a Graph Selection Matrix
+
+[Graphics cheat sheet](http://www.billiondollargraphics.com/GraphicsCheatSheet_GMG.pdf) (pdf)
+
+### Worth a mention
+
+[Gallery of Data Visualisation](http://euclid.psych.yorku.ca/SCS/Gallery/noframes.html), covering bright ideas, graphical excellence and visual delights
+
+Head to pinterest and search for boards with visualisation in their name. For instance, (my board)[https://www.pinterest.com/mariellelange/data-visualisation/]
+
+### If who don't mind reading academic literature
+
+[A Survey on Information Visualization: Recent Advances and Challenges](http://cgcad.thss.tsinghua.edu.cn/shixia/publications/InfovisSurvey/paper.pdf)
+
+### Galleries
+
+[improving-visualisation.org](http://www.improving-visualisation.org/visuals/)
