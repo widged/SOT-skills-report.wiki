@@ -18,7 +18,7 @@
 * [Getting Started With D3](https://github.com/mikedewar/getting_started_with_d3)
 * [Developing a D3.js Edge](https://github.com/GerHobbelt/Developing-a-D3.js-Edge)
 
-### Learn from the best
+### Get inspired by the best
 
 (in no particular order)
 * [Mike Bostock](http://bl.ocks.org/mbostock)
