@@ -5,6 +5,7 @@ In statsR
 * (many)
 * [topic modeling in R](https://ropensci.org/blog/2014/04/16/topic-modeling-in-R/)
 * [LDAvis](https://github.com/cpsievert/LDAvis) and [gh-pages](http://cpsievert.github.io/LDAvis/reviews/reviews.html)
+* [Introduction to Text Analysis and Topic Modeling with R](http://www.matthewjockers.net/materials/dh-2014-introduction-to-text-analysis-and-topic-modeling-with-r/)
 
 In Javascript
 * [jsLDA](https://github.com/mimno/jsLDA)
@@ -50,4 +51,3 @@ Principal component analysis (PCA) is a statistical procedure that uses an ortho
 ### Force directed graph
 
 [Visualizing topic models](http://tedunderwood.com/2012/11/11/visualizing-topic-models/)
-
