@@ -26,3 +26,10 @@ In natural language processing, Latent Dirichlet allocation (LDA) is a generativ
 
 Topic modeling is a form of text mining, a way of identifying patterns in a corpus. You take your corpus and run it through a tool which groups words across the corpus into 'topics' [journalofdigitalhumanities](http://journalofdigitalhumanities.org/2-1/topic-modeling-a-basic-introduction-by-megan-r-brett/)
 
+## Visualisations
+
+### Word clouds
+
+[Topics word clouds](https://gist.github.com/emeeks/3361332) and associated [blog post](https://dhs.stanford.edu/algorithmic-literacy/using-word-clouds-for-topic-modeling-results/)
+
+[LDA-Based Topic Modelling in Javascript](http://chaoticity.com/lda-based-topic-modelling-in-javascript-an-update/)
