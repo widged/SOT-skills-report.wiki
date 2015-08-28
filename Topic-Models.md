@@ -56,6 +56,10 @@ Principal component analysis (PCA) is a statistical procedure that uses an ortho
 
 [Visualizing topic models](http://tedunderwood.com/2012/11/11/visualizing-topic-models/)
 
+### Bubbles
+
+[Wikipedia Visualizations](http://scimaps.org/web/maps/wikipedia/)
+
 ### Tree of clusters
 
 [Visualising Structure in Topic Models](http://quantifyingmemory.blogspot.co.nz/2013/11/visualising-structure-in-topic-models.html)
