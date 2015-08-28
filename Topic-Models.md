@@ -34,6 +34,10 @@ Principal component analysis (PCA) is a statistical procedure that uses an ortho
 
 ## Visualisations
 
+### Chord Diagram
+
+[Plant companions](http://widged.github.io/SOT-skills-report/demos/wheel_example/index.html)
+
 ### Word clouds
 
 [Topics word clouds](https://gist.github.com/emeeks/3361332) and associated [blog post](https://dhs.stanford.edu/algorithmic-literacy/using-word-clouds-for-topic-modeling-results/)
