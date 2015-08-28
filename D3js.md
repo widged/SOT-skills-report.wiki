@@ -24,7 +24,7 @@
 * [Mike Bostock](http://bl.ocks.org/mbostock)
 * [syntagmatic](http://bl.ocks.org/syntagmatic)  (parallel coordinates)
 * [Jerome Cukier](http://www.jeromecukier.net/blog/category/d3/)
-[Christopher Manning](http://christophermanning.org/projects/)
+* [Christopher Manning](http://christophermanning.org/projects/)
 * [Christophe Viau](http://christopheviau.com/d3list/gallery.html)
 * [Jason Davies](https://www.jasondavies.com/) and his [blocks](http://bl.ocks.org/jasondavies) (crossfilter, geographical projections)
 * [Jim Vallandingham](http://vallandingham.me/vis/)
