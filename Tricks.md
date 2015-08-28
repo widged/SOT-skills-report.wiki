@@ -2,7 +2,7 @@
 
 Here is an example of fake data suitable for this problem:
 
-http://www.json-generator.com/api/json/get/cvqIlMvFOW?indent=2
+[Generated data](http://www.json-generator.com/api/json/get/ctYPYELIde?indent=2)
 
 Go to [json generator](http://www.json-generator.com/)
 
