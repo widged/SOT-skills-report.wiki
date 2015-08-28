@@ -20,7 +20,7 @@
 
 #### Running Code over a server
 
-Most demos will use ajax to load data from a json file. This requires the code to be run over a server. If you have nodejs already installed, run `npm install http-server -g` and navigate to the demo folder and, on the command line, run `http-server`. Then open your browser and go to http://localhost:8080.
+Most demos will use ajax to load data from some json or csv file. This requires the code to be run over a server. If you have nodejs already installed, run `npm install http-server -g` and navigate to the demo folder and, on the command line, run `http-server`. Then open your browser and go to http://localhost:8080.
 
 On OSX, if you don't have nodejs installed or are reluctant to install anything globally, run `python -m SimpleHTTPServer`. Then open your browser and go to http://localhost:8080.
 
