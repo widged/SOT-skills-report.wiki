@@ -6,6 +6,10 @@
 * [d3js bl.ocks explorer](http://bl.ocksplorer.org/#/search/d3.select)
 * [d3js weekly newsletter](https://www.dashingd3js.com/data-visualization-and-d3-newsletter)
 
+## Give it a try
+
+* Follow the instructions on the [d3js](http://d3js.org/) website. Make sure you add `<meta charset='utf-8'>` in your html document (as d3 uses unicode for math symbols)
+
 ### Code Examples that accompany d3js books on github
 
 * [Interactive Data Visualization for the Web](https://github.com/alignedleft/d3-book) by alignedleft 
