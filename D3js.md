@@ -10,6 +10,14 @@
 
 * Follow the instructions on the [d3js](http://d3js.org/) website. Make sure you add `<meta charset='utf-8'>` in your html document (as d3 uses unicode for math symbols)
 
+### Code Examples that accompany d3js books on github
+
+* [Interactive Data Visualization for the Web](https://github.com/alignedleft/d3-book) by alignedleft 
+* [Visual Storytelling with D3](https://github.com/ritchieking/d3-book)
+* [Mastering D3.js](https://github.com/pnavarrc/mastering-d3)
+* [Getting Started With D3](https://github.com/mikedewar/getting_started_with_d3)
+* [Developing a D3.js Edge](https://github.com/GerHobbelt/Developing-a-D3.js-Edge)
+
 #### Running Code over a server
 
 Most demos will use ajax to load data from a json file. This requires the code to be run over a server. If you have nodejs already installed, run `npm install http-server -g` and navigate to the demo folder and, on the command line, run `http-server`. Then open your browser and go to http://localhost:8080.
@@ -25,15 +33,6 @@ If you get tired of using the command line for each demo, create a file called s
 
 From now on, you can simply drag that file in any demo folder and double click on it. No need to open the command line anymore.
 
-
-### Code Examples that accompany d3js books on github
-
-* [Interactive Data Visualization for the Web](https://github.com/alignedleft/d3-book) by alignedleft 
-* [Visual Storytelling with D3](https://github.com/ritchieking/d3-book)
-* [Mastering D3.js](https://github.com/pnavarrc/mastering-d3)
-* [Getting Started With D3](https://github.com/mikedewar/getting_started_with_d3)
-* [Developing a D3.js Edge](https://github.com/GerHobbelt/Developing-a-D3.js-Edge)
-
 ### Get inspired by the best
 
 (in no particular order)
@@ -45,4 +44,3 @@ From now on, you can simply drag that file in any demo folder and double click o
 * [Jason Davies](https://www.jasondavies.com/) and his [blocks](http://bl.ocks.org/jasondavies) (crossfilter, geographical projections)
 * [Jim Vallandingham](http://vallandingham.me/vis/)
 * [Luis Carli](http://luiscarli.com/doc/projects)
-
