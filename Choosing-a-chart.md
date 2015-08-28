@@ -22,6 +22,8 @@
 
 [The data visualisation catalogue, by function](http://www.datavizcatalogue.com/search.html)
 
+[Treevis.net - A Visual Bibliography of Tree Visualization 2.0 by Hans-Jörg Schulz](http://www.informatik.uni-rostock.de/~hs162/treeposter/poster.html#detailview)
+
 ### Worth a mention
 
 [Gallery of Data Visualisation](http://euclid.psych.yorku.ca/SCS/Gallery/noframes.html), covering bright ideas, graphical excellence and visual delights
@@ -39,4 +41,8 @@ Head to pinterest and search for boards with visualisation in their name. For in
 
 ### Tools round up
 
+[Google Chart Gallery](https://developers.google.com/chart/interactive/docs/gallery)
+
 [The Best Tools for Visualization](http://readwrite.com/2008/03/13/the_best_tools_for_visualization)
+
+[The 37 best tools for data visualization](http://www.creativebloq.com/design-tools/data-visualization-712402)
