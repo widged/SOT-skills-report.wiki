@@ -14,9 +14,18 @@
 
 [Graphics cheat sheet](http://www.billiondollargraphics.com/GraphicsCheatSheet_GMG.pdf) (pdf)
 
+[Patterns for Information Visualization](http://www.targetprocess.com/articles/information-visualization/)
+
+[Types of information visualisation](http://designisforsharing.com/post/9559565629/types-of-information-visualization-edward)
+
+[Introduction to Data Visualization: Visualization Types](http://guides.library.duke.edu/datavis/vis_types)
+
+[The data visualisation catalogue, by function](http://www.datavizcatalogue.com/search.html)
+
 ### Worth a mention
 
 [Gallery of Data Visualisation](http://euclid.psych.yorku.ca/SCS/Gallery/noframes.html), covering bright ideas, graphical excellence and visual delights
+
 
 Head to pinterest and search for boards with visualisation in their name. For instance, (my board)[https://www.pinterest.com/mariellelange/data-visualisation/]
 
@@ -27,3 +36,7 @@ Head to pinterest and search for boards with visualisation in their name. For in
 ### Galleries
 
 [improving-visualisation.org](http://www.improving-visualisation.org/visuals/)
+
+### Tools round up
+
+[The Best Tools for Visualization](http://readwrite.com/2008/03/13/the_best_tools_for_visualization)
