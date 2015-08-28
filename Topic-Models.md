@@ -34,7 +34,7 @@ Principal component analysis (PCA) is a statistical procedure that uses an ortho
 
 ## Visualisations
 
-### Chord Diagram
+### Chord Diagram (interactive only)
 
 [Plant companions](http://widged.github.io/SOT-skills-report/demos/wheel_example/index.html)
 
@@ -60,6 +60,6 @@ Principal component analysis (PCA) is a statistical procedure that uses an ortho
 
 [Visualising Structure in Topic Models](http://quantifyingmemory.blogspot.co.nz/2013/11/visualising-structure-in-topic-models.html)
 
-### Elastic lists
+### Elastic lists (interactive only)
 
 [Elastic Lists for Faceted Search](http://thenoisychannel.com/2010/05/20/elastic-lists-for-faceted-search-now-open-source)
