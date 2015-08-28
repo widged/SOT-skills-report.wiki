@@ -24,16 +24,23 @@ Most demos will use ajax to load data from some json or csv file. This requires 
 
 If you prefer to keep it minimal, different options. 
 
-If you have nodejs already installed, run `npm install http-server -g` and navigate to the demo folder and, on the command line, run `http-server`. Then open your browser and go to http://localhost:8080.
+On any platform, if you have nodejs already installed, run `npm install http-server -g` and navigate to the demo folder and, on the command line, run `http-server`. Then open your browser and go to http://localhost:8080.
 
 On OSX, if you don't have nodejs installed or are reluctant to install anything globally, run `python -m SimpleHTTPServer`. Then open your browser and go to http://localhost:8080.
 
-If you get tired of using the command line for each demo, create a file called server.command, make the file executable `chmod u+x server.command`, paste this content in it.
+On Unix environments, if you get tired of using the command line for each demo, create a file called server.command, make the file executable `chmod u+x server.command`, paste this content in it.
 
     #!/bin/bash
     cd "$(dirname "$0")"
-    open http://0.0.0.0:8080/
-    http-server
+    open http://0.0.0.0:8000/
+    python -m SimpleHTTPServer
+
+or 
+
+   #!/bin/bash
+   cd "$(dirname "$0")"
+   open http://0.0.0.0:8080/
+   http-server
 
 From now on, you can simply drag that file in any demo folder and double click on it. No need to open the command line anymore.
 
