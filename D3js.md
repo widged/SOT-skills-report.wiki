@@ -22,7 +22,7 @@
 
 Most demos will use ajax to load data from some json or csv file. This requires the code to be run over a server. If you feel like overdoing it, download [Xampp](https://www.apachefriends.org/index.html) to run a server on your local machine. 
 
-If you prefer to be able to run demos from wherever there are on your machine, different options. 
+If you prefer to be able to run demos from wherever they are on your machine, different options. 
 
 On any platform, if you have nodejs already installed, run `npm install http-server -g` and navigate to the demo folder and, on the command line, run `http-server`. Then open your browser and go to `http://localhost:8080`.
 
