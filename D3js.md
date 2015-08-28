@@ -1,7 +1,7 @@
 ## Demos
 
-[d3 gallery](http://christopheviau.com/d3list/gallery.html)
-[d3js weekly newsletter](https://www.dashingd3js.com/data-visualization-and-d3-newsletter)
+* [d3 gallery](http://christopheviau.com/d3list/gallery.html)
+* [d3js weekly newsletter](https://www.dashingd3js.com/data-visualization-and-d3-newsletter)
 
 
 ## Learn from the best
