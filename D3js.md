@@ -37,12 +37,12 @@ On Unix environments, if you get tired of using the command line for each demo, 
 
 or 
 
-   #!/bin/bash
-   cd "$(dirname "$0")"
-   open http://0.0.0.0:8080/
-   http-server
+    #!/bin/bash
+    cd "$(dirname "$0")"
+    open http://0.0.0.0:8080/
+    http-server
 
-From now on, you can simply drag that file in any demo folder and double click on it. No need to open the command line anymore.
+From now on, you can simply drag that file in any demo folder and double click on it. No need to open the command line anymore. (Remember to press the reload button on the browser window that automatically opened)
 
 On Windows, download the [windows webserver](https://github.com/GerHobbelt/Developing-a-D3.js-Edge/tree/master/webserver) provided with the sample code of developing a d3js edge. As per the instructions given "Start the application and drag index.html onto the window to have the server serve this collection."
 
