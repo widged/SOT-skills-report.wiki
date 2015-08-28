@@ -11,3 +11,18 @@ In Javascript
 * [dirilecht](https://github.com/scijs/dirichlet)
 * [lda_tweets](https://github.com/wellecks/lda_tweets) and [accompanying blog post](https://wellecks.wordpress.com/2014/09/06/these-are-your-tweets-on-lda-part-ii/)
 * [DPGMM.js](https://github.com/chrisschuette/DPGMM.js)
+
+## Techniques
+
+### Latent Semantic Analysis (LSA)
+
+Latent semantic analysis (LSA) is a technique in natural language processing, in particular in vectorial semantics, of analyzing relationships between a set of documents and the terms they contain by producing a set of concepts related to the documents and terms. [Wikipedia](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation)
+
+### Latent Dirichlet allocation (LDA)
+
+In natural language processing, Latent Dirichlet allocation (LDA) is a generative model that allows sets of observations to be explained by unobserved groups that explain why some parts of the data are similar. [Wikipedia](https://en.wikipedia.org/wiki/Latent_semantic_analysis)
+
+### Topic Modeling 
+
+Topic modeling is a form of text mining, a way of identifying patterns in a corpus. You take your corpus and run it through a tool which groups words across the corpus into 'topics' [journalofdigitalhumanities](http://journalofdigitalhumanities.org/2-1/topic-modeling-a-basic-introduction-by-megan-r-brett/)
+
