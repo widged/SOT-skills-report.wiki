@@ -9,3 +9,11 @@
 ![Top 10 IT skills](http://greythorn.com.au/media/greythorn/Top%2010%20IT%20Skills.jpg)
 
 ![IT job trends](http://regulargeek.com/wordpress/wp-content/uploads/2011/02/indeedWeb20JobTrendsFeb2010.png)
+
+![ICT skills overview](http://www.infographicspedia.com/wp-content/uploads/2014/04/2014-How-ICT-jobs-demand-are-Crowding-Job-Market-infographic.jpg)
+
+## Infographics
+
+![Employment report](http://cnnyourbottomline.files.wordpress.com/2012/06/may-jobs-infographic.png)
+
+![Analysis of the UK self employed workforce](http://www.boox.co.uk/wp-content/uploads/2012/11/boox_report_infographic_web_version.jpg)
