@@ -1,1 +1,1 @@
-Moved to [data-for-good project](https://github.com/widged/data-for-good/wiki/Telling-Stories-with-Data)
+Moved to [data-for-good project](https://github.com/widged/data-for-good/wiki/Visualisation-::-Telling-Stories-with-Data)
