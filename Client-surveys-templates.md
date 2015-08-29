@@ -8,7 +8,7 @@
 1. How can you best reach them?
 1. How might they resist? 
 
-[Seven questions to knowing your audience](http://cdn.www.duarte.com/wp-content/uploads/2013/04/AudienceNeedsMap_thumb.png)
+Taken from [Seven questions to knowing your audience](http://cdn.www.duarte.com/wp-content/uploads/2013/04/AudienceNeedsMap_thumb.png)
 
 ### Client survey in the context of a website redesign
 
@@ -19,7 +19,7 @@ Of relevance here
 1. What is the primary “action” the site visitor should take when coming to your site (make a purchase, become a member, search for information)?
 1. What are the key reasons why the target audience chooses your company’s products and/or services (cost, service, value)? 
 
-[web 2.0 redesign Client Survey](http://www.web-redesign.com/downloads/03_client-survey.pdf)
+Taken from [web 2.0 redesign Client Survey](http://www.web-redesign.com/downloads/03_client-survey.pdf)
 
 ### 10 rules that make an infographic cool and go viral
 
@@ -34,5 +34,5 @@ Of relevance here
 1. Go viral
 1. Make a summary
 
-[in full](https://s-media-cache-ak0.pinimg.com/736x/02/51/c9/0251c961e571ca6bfef22c224ecd3f20.jpg)
+Taken from [in full](https://s-media-cache-ak0.pinimg.com/736x/02/51/c9/0251c961e571ca6bfef22c224ecd3f20.jpg)
 
