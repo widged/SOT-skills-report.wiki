@@ -8,3 +8,5 @@ WIP. To be finalized at next meeting. See [Group notes](https://docs.google.com/
 ## Inspiration, Reference Material
 
 [Absolute IT Tech (salaray) trends report](http://www.absoluteit.co.nz/2014/12/it-jobs-have-the-total-package/)
+
+![Skills demand vs availability](http://t1.gstatic.com/images?q=tbn:ANd9GcT23aElcskb_ZfLcFA6VcYyj2rj3mblQptcd566Hjl2VKhmQXFwrQ)
