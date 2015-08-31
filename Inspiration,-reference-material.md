@@ -9,6 +9,9 @@
 
 A somewhat compact representation of the proportion of different skills under different categories. 
 
+### Icycle
+
+![](https://gist.github.com/mbostock/4347473/raw/thumbnail.png)
 
 #### Bubble (force directed) graphs 
 
@@ -26,7 +29,7 @@ Can be turned into a quite elegant static or interactive options
 
 [Student Lotto - Shiraz analysis](http://slodge.com/teach/)
 
-### Total numbers / Contrasting Densities
+### Total counts / Contrasting Densities
 
 #### Bar chart - cartesian coordinates
 
@@ -39,6 +42,10 @@ Classical but boring
 ![](http://kwout.com/cutout/s/kg/w2/ukn_w200.jpg)
 
 Nice examples: [Visualization of Beijing Air Pollution](http://scottcheng.github.io/bj-air-vis/)
+
+#### Little men
+
+![](http://christopheviau.com/d3_thumbs/TinyGrab%20Screen%20Shot%202-19-13%208.33.05%20AM.png)
 
 #### Sedimentation
 
@@ -88,6 +95,10 @@ Why? Because it is original and different. For the coding of the levels of profi
 ![](http://christopheviau.com/d3_thumbs/TinyGrab%20Screen%20Shot%202-28-13%209.47.33%20AM.png)
 
 [demo](http://peopleviz.gforge.inria.fr/oecd_BLI_radar_chart/)
+
+### Comparing two groups
+
+![](http://christopheviau.com/d3_thumbs/TinyGrab%20Screen%20Shot%204-29-13%205.20.27%20PM.png)
 
 ### Comparing the order of things (10 top skills as paid vs theoretical levels )
 
