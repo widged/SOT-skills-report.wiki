@@ -7,6 +7,33 @@
 Why? Because it is original and different. For the coding of the levels of proficiency. 
 
 
+### Tree maps
+
+![treemap](https://gist.github.com/mbostock/4063582/raw/thumbnail.png)
+
+A somewhat compact representation of the proportion of different skills under different categories. 
+
+### Bubble (force directed) graphs 
+
+![bubble](https://gist.github.com/mbostock/4063269/raw/thumbnail.png)
+
+Another representation of the proportion of different skills under different categories. 
+
+![](https://gist.github.com/mbostock/4063530/raw/thumbnail.png)
+
+Possibly of interest to computer science student. [Packing algorithms](https://en.wikipedia.org/wiki/Circle_packing_theorem) are quite interesting.
+
+Can be turned into a quite elegant static or interactive options
+
+[Student Lotto - Shiraz analysis](http://slodge.com/teach/)
+
+
+### Chord
+
+![chord](http://kwout.com/cutout/8/tm/dx/5az_w200.jpg)
+
+To show how skills tend to co-occur (works best as an interactive)
+
 ## Recruiting companies reports
 
 [Absolute IT Tech (salary) trends report](http://www.absoluteit.co.nz/2014/12/it-jobs-have-the-total-package/)
