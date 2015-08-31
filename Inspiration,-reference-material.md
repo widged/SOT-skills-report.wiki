@@ -1,3 +1,12 @@
+## Graphs that suit our data
+
+### Sentiment wave
+
+![sentiment wave](https://github.com/lithiumtech/li-visualizations/raw/master/images/sentiment_wave.png)
+
+Why? Because it is original and different. For the coding of the levels of proficiency. 
+
+
 ## Recruiting companies reports
 
 [Absolute IT Tech (salary) trends report](http://www.absoluteit.co.nz/2014/12/it-jobs-have-the-total-package/)
