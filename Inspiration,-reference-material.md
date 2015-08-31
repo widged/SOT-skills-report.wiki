@@ -1,15 +1,7 @@
 ## Graphs that suit our data
 
-### Proficiency levels (interest, theoretical, paid)
 
-#### Sentiment wave
-
-![sentiment wave](https://github.com/lithiumtech/li-visualizations/raw/master/images/sentiment_wave.png)
-
-Why? Because it is original and different. For the coding of the levels of proficiency. 
-
-
-### Skills by Proficiency levels (interest, theoretical, paid)
+### Contrasting different subgroups
 
 #### Tree maps
 
@@ -56,6 +48,15 @@ Alternative for bar charts, gives a better feel of student as individuals.
 #### Heatmap
 
 ![](https://raw.github.com/CompassInc/correlation-explorer/gh-pages/screenshot.png)
+
+### Proficiency levels (interest, theoretical, paid)
+
+#### Sentiment wave
+
+![sentiment wave](https://github.com/lithiumtech/li-visualizations/raw/master/images/sentiment_wave.png)
+
+Why? Because it is original and different. For the coding of the levels of proficiency. 
+
 
 ### skills co-occurence
 
