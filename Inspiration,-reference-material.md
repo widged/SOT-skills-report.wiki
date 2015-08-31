@@ -130,7 +130,7 @@ Carries the notion of progression (theoretical vs paid)
 
 #### dynamically linked graphs
 
-![](https://19de246d089552b593497defa7e64f165aa81f10.googledrive.com/host/0B7G1I9OfZ_ylbDUxa0JqLVMyRzg/)
+[demo](https://19de246d089552b593497defa7e64f165aa81f10.googledrive.com/host/0B7G1I9OfZ_ylbDUxa0JqLVMyRzg/)
 
 
 ## Recruiting companies reports
