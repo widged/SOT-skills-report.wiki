@@ -8,9 +8,13 @@
 
 ![Top 10 IT skills](http://greythorn.com.au/media/greythorn/Top%2010%20IT%20Skills.jpg)
 
-![IT job trends](http://regulargeek.com/wordpress/wp-content/uploads/2011/02/indeedWeb20JobTrendsFeb2010.png)
+![GenX vs GenY](http://wagepoint.com/blog/wp-content/uploads/2013/05/New-Age-Jobs-_-Wagepoint.jpg)
 
 ![ICT skills overview](http://www.infographicspedia.com/wp-content/uploads/2014/04/2014-How-ICT-jobs-demand-are-Crowding-Job-Market-infographic.jpg)
+
+![IT job trends](http://regulargeek.com/wordpress/wp-content/uploads/2011/02/indeedWeb20JobTrendsFeb2010.png)
+
+
 
 ## Infographics
 
