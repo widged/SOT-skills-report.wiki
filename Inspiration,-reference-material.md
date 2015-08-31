@@ -9,6 +9,7 @@
 
 A somewhat compact representation of the proportion of different skills under different categories. 
 
+
 #### Bubble (force directed) graphs 
 
 ![bubble](https://gist.github.com/mbostock/4063269/raw/thumbnail.png)
@@ -97,6 +98,14 @@ Why? Because it is original and different. For the coding of the levels of profi
 ![](http://christopheviau.com/d3_thumbs/TinyGrab%20Screen%20Shot%202-27-13%2010.08.27%20AM.png)
 
 [demo](http://www.nytimes.com/interactive/2013/01/15/us/a-migration-of-unmarried-men.html?ref=us&_r=0)
+
+#### Marimeko
+
+![](http://dimplejs.org/images/bars_vertical_mekko.png)
+
+Carries the notion of progression (theoretical vs paid)
+
+[demo](http://dimplejs.org/examples_viewer.html?id=bars_vertical_mekko)
 
 ## Recruiting companies reports
 
