@@ -96,6 +96,8 @@ Why? Because it is original and different. For the coding of the levels of profi
 
 [demo](http://peopleviz.gforge.inria.fr/oecd_BLI_radar_chart/)
 
+![](http://peltiertech.com/images/2010-04/BIS-by-vendor.png)
+
 ### Comparing two groups
 
 ![](http://christopheviau.com/d3_thumbs/TinyGrab%20Screen%20Shot%204-29-13%205.20.27%20PM.png)
