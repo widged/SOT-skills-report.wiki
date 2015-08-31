@@ -67,9 +67,11 @@ Alternative for bar charts, gives a better feel of student as individuals.
 
 ### Small multiples
 
-![](http://peopleviz.gforge.inria.fr/oecd_BLI_radar_chart/)
+![](http://christopheviau.com/d3_thumbs/TinyGrab%20Screen%20Shot%202-28-13%209.47.33%20AM.png)
 
 [demo](http://peopleviz.gforge.inria.fr/oecd_BLI_radar_chart/)
+
+
 
 ## Recruiting companies reports
 
