@@ -118,6 +118,14 @@ Carries the notion of progression (theoretical vs paid)
 
 [demo](http://dimplejs.org/examples_viewer.html?id=bars_vertical_mekko)
 
+
+### Strictly interactive
+
+#### linked graphs
+
+![](https://19de246d089552b593497defa7e64f165aa81f10.googledrive.com/host/0B7G1I9OfZ_ylbDUxa0JqLVMyRzg/)
+
+
 ## Recruiting companies reports
 
 [Absolute IT Tech (salary) trends report](http://www.absoluteit.co.nz/2014/12/it-jobs-have-the-total-package/)
