@@ -33,7 +33,7 @@ Can be turned into a quite elegant static or interactive options
 
 [Student Lotto - Shiraz analysis](http://slodge.com/teach/)
 
-### Total numbers 
+### Total numbers / Contrasting Densities
 
 #### Bar chart - cartesian coordinates
 
@@ -53,6 +53,10 @@ Nice examples: [Visualization of Beijing Air Pollution](http://scottcheng.github
 
 Alternative for bar charts, gives a better feel of student as individuals.
 
+#### Heatmap
+
+![](https://raw.github.com/CompassInc/correlation-explorer/gh-pages/screenshot.png)
+
 ### skills co-occurence
 
 #### Chord
@@ -60,6 +64,12 @@ Alternative for bar charts, gives a better feel of student as individuals.
 ![chord](http://kwout.com/cutout/8/tm/dx/5az_w200.jpg)
 
  (works best as an interactive)
+
+#### Matrix
+
+![](http://christopheviau.com/d3_thumbs/TinyGrab%20Screen%20Shot%202-27-13%2010.32.53%20AM.png)
+
+[demo](http://colloquial.herokuapp.com/vis)
 
 #### Chernoff faces
 
