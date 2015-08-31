@@ -72,6 +72,12 @@ Why? Because it is original and different. For the coding of the levels of profi
 
 [demo](http://colloquial.herokuapp.com/vis)
 
+### Hive plot
+
+![](http://christopheviau.com/d3_thumbs/TinyGrab%20Screen%20Shot%203-1-13%202.52.54%20PM.png)
+
+[demo](http://bl.ocks.org/saraquigley/raw/2346962/)
+
 #### Chernoff faces
 
 ![Chernoff faces](http://mathworld.wolfram.com/images/eps-gif/ChernoffFaces_1000.gif)
