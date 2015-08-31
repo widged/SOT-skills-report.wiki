@@ -118,10 +118,15 @@ Carries the notion of progression (theoretical vs paid)
 
 [demo](http://dimplejs.org/examples_viewer.html?id=bars_vertical_mekko)
 
+### Multiple insights
+
+### static linked graphs
+
+![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7Sw70dXyW4jJbBFDabjchE_nq8dHLktPu9scSidYUYu-1nrxgbQ)
 
 ### Strictly interactive
 
-#### linked graphs
+#### dynamically linked graphs
 
 ![](https://19de246d089552b593497defa7e64f165aa81f10.googledrive.com/host/0B7G1I9OfZ_ylbDUxa0JqLVMyRzg/)
 
