@@ -1,19 +1,23 @@
 ## Graphs that suit our data
 
-### Sentiment wave
+### Proficiency levels (interest, theoretical, paid)
+
+#### Sentiment wave
 
 ![sentiment wave](https://github.com/lithiumtech/li-visualizations/raw/master/images/sentiment_wave.png)
 
 Why? Because it is original and different. For the coding of the levels of proficiency. 
 
 
-### Tree maps
+### Skills by Proficiency levels (interest, theoretical, paid)
+
+#### Tree maps
 
 ![treemap](https://gist.github.com/mbostock/4063582/raw/thumbnail.png)
 
 A somewhat compact representation of the proportion of different skills under different categories. 
 
-### Bubble (force directed) graphs 
+#### Bubble (force directed) graphs 
 
 ![bubble](https://gist.github.com/mbostock/4063269/raw/thumbnail.png)
 
@@ -29,7 +33,6 @@ Can be turned into a quite elegant static or interactive options
 
 [Student Lotto - Shiraz analysis](http://slodge.com/teach/)
 
-
 ### Total numbers 
 
 #### Bar chart - cartesian coordinates
@@ -38,7 +41,7 @@ Can be turned into a quite elegant static or interactive options
 
 Classical but boring
 
-### Line chart - polar coordinates
+#### Line chart - polar coordinates
 
 ![](http://kwout.com/cutout/s/kg/w2/ukn_w200.jpg)
 
@@ -50,7 +53,7 @@ Nice examples: [Visualization of Beijing Air Pollution](http://scottcheng.github
 
 Alternative for bar charts, gives a better feel of student as individuals.
 
-### To show how skills tend to co-occur
+### skills co-occurence
 
 #### Chord
 
