@@ -88,7 +88,15 @@ Why? Because it is original and different. For the coding of the levels of profi
 
 [demo](http://peopleviz.gforge.inria.fr/oecd_BLI_radar_chart/)
 
+### Comparing the order of things (10 top skills as paid vs theoretical levels )
 
+#### slope graph
+
+![](http://christopheviau.com/d3_thumbs/TinyGrab%20Screen%20Shot%205-25-13%203.41.46%20PM.png)
+
+![](http://christopheviau.com/d3_thumbs/TinyGrab%20Screen%20Shot%202-27-13%2010.08.27%20AM.png)
+
+[demo](http://www.nytimes.com/interactive/2013/01/15/us/a-migration-of-unmarried-men.html?ref=us&_r=0)
 
 ## Recruiting companies reports
 
