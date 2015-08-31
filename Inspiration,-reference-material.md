@@ -25,14 +25,48 @@ Possibly of interest to computer science student. [Packing algorithms](https://e
 
 Can be turned into a quite elegant static or interactive options
 
+![](http://christopheviau.com/d3_thumbs/TinyGrab%20Screen%20Shot%202-7-13%202.42.33%20PM.png)
+
 [Student Lotto - Shiraz analysis](http://slodge.com/teach/)
 
 
-### Chord
+### Total numbers 
+
+#### Bar chart - cartesian coordinates
+
+![](http://christopheviau.com/d3_thumbs/TinyGrab%20Screen%20Shot%205-28-13%209.13.29%20AM.png)
+
+Classical but boring
+
+### Line chart - polar coordinates
+
+![](http://kwout.com/cutout/s/kg/w2/ukn_w200.jpg)
+
+Nice examples: [Visualization of Beijing Air Pollution](http://scottcheng.github.io/bj-air-vis/)
+
+#### Sedimentation
+
+![sedimentation](http://christopheviau.com/d3_thumbs/TinyGrab%20Screen%20Shot%203-4-13%209.33.47%20AM.png)
+
+Alternative for bar charts, gives a better feel of student as individuals.
+
+### To show how skills tend to co-occur
+
+#### Chord
 
 ![chord](http://kwout.com/cutout/8/tm/dx/5az_w200.jpg)
 
-To show how skills tend to co-occur (works best as an interactive)
+ (works best as an interactive)
+
+#### Chernoff faces
+
+![Chernoff faces](http://mathworld.wolfram.com/images/eps-gif/ChernoffFaces_1000.gif)
+
+### Small multiples
+
+![](http://peopleviz.gforge.inria.fr/oecd_BLI_radar_chart/)
+
+[demo](http://peopleviz.gforge.inria.fr/oecd_BLI_radar_chart/)
 
 ## Recruiting companies reports
 
